@@ -1,3 +1,11 @@
+---
+title: "The Senior Engineer vs. The Speedster: How AI Tackles Advent of Code"
+date: 2025-12-17
+description: "Gemini 3 Pro vs. Gemini 3 Flash solving Advent of Code 2025 — a study in engineering maturity, code quality, and when to use each model."
+tags: [Gemini, GenAI, java, googlecloud]
+image: /assets/images/aoc.png
+---
+
 # The Senior Engineer vs. The Speedster: How AI Tackles Advent of Code
 
 Every December, many developers from around the world tackle the **[Advent of Code](https://adventofcode.com/)** challenges — a much loved tradition of daily programming puzzles, increasingly complex, ranging from warm-up exercises to complex algorithmic challenges. 

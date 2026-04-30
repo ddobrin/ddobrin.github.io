@@ -1,7 +1,32 @@
 name: Dan Dobrin
-theme: jekyll-theme-cayman
-title: Dan Dobrin's blog
-description: Developing with Java and Generative AI
+title: "Dan Dobrin"
+tagline: "Engineering with Java & Generative AI"
+description: "Practical deep dives into Java, Gemini, LangChain4J, and modern cloud engineering."
+url: "https://ddobrin.github.io"
+author:
+  name: Dan Dobrin
+  twitter: ddobrin
+  github: ddobrin
+
 markdown: GFM
-posts: /_posts
+highlighter: rouge
 future: true
+
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Dan Dobrin"
+
+exclude:
+  - README.md
+  - LICENSE
+  - "*.sh"

@@ -1,3 +1,10 @@
+---
+title: "Test-Driven Development with Java, Spring Boot, and Duet AI"
+date: 2024-02-21
+description: "How Duet AI accelerates TDD workflows in Java and Spring Boot — from understanding unfamiliar codebases to implementing and testing new endpoints on Cloud Run."
+tags: [DuetAI, GenAI, java, springboot, cloudrun, googlecloud]
+---
+
 # Test-driven Development with Duet AI for Java & Spring Boot Applications
 Many times, as a developer, I have been asked to quickly add business functionality to an existing app. 
 As I might not be familiar with the app, I am wondering if Duet AI could help me gain an understanding of the 

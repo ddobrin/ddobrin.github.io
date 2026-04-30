@@ -1,3 +1,10 @@
+---
+title: "Long Document Summarization Techniques in Java with LangChain4J and Gemini"
+date: 2024-07-06
+description: "Comparing Prompt Stuffing, Map-Reduce, and Refine summarization patterns for enterprise documents using Java, LangChain4J, and Vertex AI Gemini models."
+tags: [Gemini, GenAI, java, springboot, langchain4j, googlecloud]
+---
+
 # Long Document Summarization Techniques with Java with Langchain4J and Gemini models
 
 Suppose your organization has a large number of documents, in various formats, and you, a Java developer, are tasked to efficiently summarize the content of each document.

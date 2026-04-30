@@ -1,3 +1,9 @@
+---
+title: "The Future of Java Performance in Cloud Run: Native Java, CRaC and Project Leyden"
+date: 2024-02-13
+description: "A deep-dive comparison of GraalVM Native Images, CRaC checkpoint/restore, and Project Leyden for improving Java startup time and resource efficiency in serverless environments."
+tags: [native, graalvm, crac, leyden, java, serverless, cloudrun, googlecloud]
+---
 
 # The Future of Java Performance in Cloud Run: Native Java, CRaC and Project Leyden
 

@@ -1,0 +1,44 @@
+---
+layout: default
+---
+
+<article class="post">
+  <header class="post-header">
+    <div class="post-header-meta">
+      <a href="{{ '/' | relative_url }}" class="back-link">&larr; All posts</a>
+      <time datetime="{{ page.date | date_to_xmlschema }}">
+        {{ page.date | date: "%B %-d, %Y" }}
+      </time>
+    </div>
+
+    <h1 class="post-title gradient-text">{{ page.title }}</h1>
+
+    {% if page.description %}
+      <p class="post-subtitle">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="post-meta-row">
+      <span class="post-author">{{ page.author | default: site.author.name }}</span>
+      <span class="reading-time-badge">
+        {% assign words = content | number_of_words %}
+        {% assign minutes = words | divided_by: 200 %}
+        {% if minutes < 1 %}1{% else %}{{ minutes }}{% endif %} min read
+      </span>
+      {% if page.tags and page.tags.size > 0 %}
+        <div class="post-tags">
+          {% for tag in page.tags %}
+            <span class="tag-pill">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="post-content prose">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    <a href="{{ '/' | relative_url }}" class="back-link">&larr; Back to all posts</a>
+  </footer>
+</article>
